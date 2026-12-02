@@ -1,5 +1,5 @@
 {
-  "balance": 29863.96,
+  "balance": 33414.65,
   "positions": {
     "TECH": {
       "symbol": "TECH",
@@ -51,16 +51,6 @@
       "take_profit": 15.8,
       "opened_at": "2026-11-02T17:35:23.865090+00:00"
     },
-    "USDJPY=X": {
-      "symbol": "USDJPY=X",
-      "asset_class": "forex",
-      "side": "LONG",
-      "quantity": 22.077396,
-      "avg_price": 157.660004,
-      "stop_loss": 156.08,
-      "take_profit": 160.81,
-      "opened_at": "2026-11-05T21:38:36.326371+00:00"
-    },
     "EVRG": {
       "symbol": "EVRG",
       "asset_class": "equity",
@@ -73,6 +63,22 @@
     }
   },
   "trades": [
+    {
+      "id": "92e08dcdfa83",
+      "ticker": "USDJPY=X",
+      "type": "SELL",
+      "price": 160.828995,
+      "shares": 22.077396,
+      "date": "2026-12-02T21:08:07.901895+00:00",
+      "pattern": "SL/TP exit",
+      "reasoning": "Take-profit hit @ 160.828995 (TP 160.81)",
+      "confidence": 1.0,
+      "source": "take_profit",
+      "asset_class": "forex",
+      "stop_loss": null,
+      "take_profit": null,
+      "realized_pnl": 69.96
+    },
     {
       "id": "a36698efda9c",
       "ticker": "DIS",
@@ -8550,5 +8556,5 @@
       "source": "ai"
     }
   ],
-  "realized_pnl": -1547.49
+  "realized_pnl": -1477.53
 }
