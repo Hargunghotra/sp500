@@ -1,5 +1,5 @@
 {
-  "balance": 36019.89,
+  "balance": 37995.03,
   "positions": {
     "TECH": {
       "symbol": "TECH",
@@ -10,16 +10,6 @@
       "stop_loss": 70.3,
       "take_profit": 76.83,
       "opened_at": "2026-10-13T23:56:36.677990+00:00"
-    },
-    "AAPL": {
-      "symbol": "AAPL",
-      "asset_class": "equity",
-      "side": "LONG",
-      "quantity": 6.0,
-      "avg_price": 339.5,
-      "stop_loss": 329.32,
-      "take_profit": 359.87,
-      "opened_at": "2026-10-21T13:18:27.860823+00:00"
     },
     "REG": {
       "symbol": "REG",
@@ -53,6 +43,22 @@
     }
   },
   "trades": [
+    {
+      "id": "e11f9c828546",
+      "ticker": "AAPL",
+      "type": "SELL",
+      "price": 329.190002,
+      "shares": 6.0,
+      "date": "2026-12-15T19:14:29.732370+00:00",
+      "pattern": "SL/TP exit",
+      "reasoning": "Stop-loss hit @ 329.190002 (SL 329.32)",
+      "confidence": 1.0,
+      "source": "stop_loss",
+      "asset_class": "equity",
+      "stop_loss": null,
+      "take_profit": null,
+      "realized_pnl": -61.86
+    },
     {
       "id": "c541b3f038ea",
       "ticker": "EVRG",
@@ -8562,5 +8568,5 @@
       "source": "ai"
     }
   ],
-  "realized_pnl": -1582.0
+  "realized_pnl": -1643.86
 }
