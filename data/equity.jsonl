@@ -900,3 +900,4 @@
 {"timestamp": "2026-12-16T11:34:10.259268+00:00", "equity": 48389.67, "cash": 37995.03, "positions_value": 10394.64, "unrealized_pnl": 35.43}
 {"timestamp": "2026-12-16T18:29:46.322212+00:00", "equity": 48353.79, "cash": 37995.03, "positions_value": 10358.76, "unrealized_pnl": -0.45}
 {"timestamp": "2026-12-17T00:29:18.616278+00:00", "equity": 48341.76, "cash": 37995.03, "positions_value": 10346.73, "unrealized_pnl": -12.48}
+{"timestamp": "2026-12-17T14:42:34.546109+00:00", "equity": 48334.5, "cash": 37995.03, "positions_value": 10339.47, "unrealized_pnl": -19.74}
